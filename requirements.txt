@@ -1,0 +1,13 @@
+flask
+flask-cors
+pandas
+flask-mail
+networkx
+scikit-learn
+igraph
+leidenalg
+numpy
+geopy
+flask-sqlalchemy
+rasterio
+geopandas
