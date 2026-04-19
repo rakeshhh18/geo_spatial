@@ -11,3 +11,5 @@ geopy
 flask-sqlalchemy
 rasterio
 geopandas
+uvicorn
+fastapi
